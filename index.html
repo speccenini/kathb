@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Katholisch Beten | Start</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="home">
+    <header class="topbar shell">
+      <a class="brand" href="index.html">Katholisch Beten</a>
+      <p class="meta-text">Modus: <span class="theme-status">Hell</span></p>
+    </header>
+
+    <nav class="tabbar shell" aria-label="Hauptnavigation">
+      <a data-nav="home" href="index.html">Start</a>
+      <a data-nav="prayers" href="prayers.html">Gebete</a>
+      <a data-nav="rosary" href="rosary.html">Rosenkranz</a>
+      <a data-nav="gottesdienst" href="gottesdienst.html">Gottesdienst</a>
+      <a data-nav="settings" href="settings.html">Einstellungen</a>
+    </nav>
+
+    <main class="shell page-grid">
+      <section class="hero card">
+        <p class="eyebrow">Offline iPhone Prayer Companion</p>
+        <h1>Katholisch Beten</h1>
+        <p class="subtitle">
+          Deutsche katholische Gebete, Rosenkranz-Begleitung und Angelus-Erinnerungen in einer
+          klaren mobilen Webversion.
+        </p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="prayers.html">Gebete öffnen</a>
+          <a class="btn btn-secondary" href="rosary.html">Rosenkranz starten</a>
+          <a class="btn btn-secondary" href="gottesdienst.html">Messe ansehen</a>
+        </div>
+      </section>
+
+      <section class="stats card">
+        <h2>Inhalt</h2>
+        <div class="stats-grid">
+          <article>
+            <p class="stat-label">Kategorien</p>
+            <p id="home-category-count" class="stat-value">-</p>
+          </article>
+          <article>
+            <p class="stat-label">Gebete</p>
+            <p id="home-prayer-count" class="stat-value">-</p>
+          </article>
+          <article>
+            <p class="stat-label">Rosenkranz-Mysterien</p>
+            <p id="home-mystery-count" class="stat-value">-</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Empfohlene Gebete</h2>
+        <div id="home-featured-prayers" class="stack"></div>
+      </section>
+    </main>
+
+    <footer class="shell footer">
+      <p>Version HTML-Prototyp fuer spaetere iPhone-App-Transformation.</p>
+    </footer>
+
+    <script src="app.js" defer></script>
+  </body>
+</html>
